@@ -1,0 +1,17 @@
+build/
+dist/
+*.exe
+*.dll
+*.pyd
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.spec
+.DS_Store
+Thumbs.db
+*.log
+venv/
+.venv/
+data/*.json
+data/*.csv
